@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logos {
+    display: flex;
+    font-family: 'Irish Grover', cursive;
+    padding: 50px;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.logo-ly {
+    color: #2ecc71;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    list-style: none;
+}
+
+ul li a {
+    position: relative;
+    text-decoration: none;
+    color: #000;
+    padding-bottom: 5px;
+}
+
+ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #2ecc71;
+    transition: width 0.9s;
+}
+
+ul li a:hover::after {
+    width: 101%;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #000;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+}
+
+.ikons {
+    font-size: 25px;
+    margin-top: -20px;
+}
+
+.fa-solid, .fa-regular {
+    transition: 0.7s;
+}
+
+.fa-solid:hover {
+    transform: translateY(-10px);
+}
+
+.fa-regular:hover {
+    transform: translateY(-10px);
+}
+
+.twenty-nine {
+    font-size: 10px;
+    color: #FF0000;
+    margin-left: 100px;
+    margin-top: -40px;
+}
+
+.profiles {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    text-align: end;
+    gap: 6px;
+    width: 300px;
+    height: 35px;
+}
+
+.headers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 270px;
+    gap: 100px;
+    margin-top: -80px;
+}
+
+.favorites-book {
+    font-weight: 400;
+    font-size: 32px;
+    padding: 110px;
+}
+
+.container {
+    height: auto;
+}
+
+
+
+body {
+    overflow-x: hidden;
+}
+
+.headers {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.h-three {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 28px;
+}
+
+.mes-sage {
+    padding: 40px;
+}
+
+.ico-ns {
+    position: relative;
+    font-size: 25px;
+    left: 80px;
+}
+
+.ikiqay-p {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.prices {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.container-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+
+.header-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+
+.big-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 150px;
+}
+
+
+.read-h-one {
+    padding: 30px 40px;
+    font-family: 'Irish Grover', cursive;
+    font-size: 26px;
+    font-size: 60px;
+}
+
+.borders {
+    width: 1520px;
+    height: 344px;
+    border: 2px solid #cccccc;
+    margin-top: 200px;
+}
+
+.phones-number {
+    padding: -10px -10px;
+    margin-left: 40px;
+    font-weight: 400;
+}
+
+.container-nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.lys {
+    font-size: 64px;
+    color: #00DC64;
+}
+
+.nav-ul-head {
+    margin-top: -110px;
+}
+
+.ul-heads {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.ul-heads>li>a {
+    text-decoration: none;
+    color: #000;
+}
+
+.li-visa {
+    max-width: 100px;
+}
+
+.image-visa {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    justify-content: center;
+    margin-left: 900px;
+}
+
+.bg-footer {
+    position: absolute;
+    box-shadow: -30px -10px 100px 100px #9AE1BC85;
+    left: 1470px;
+    margin-top: -120px;
+}
+
+.icons-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-top: 40px;
+}
+
+.pink-bgs {
+    position: absolute;
+    box-shadow: -20px 20px 100px 100px #F7DAD680;
+    left: 170px;
+}
+
+.fa-brands {
+    transition: 0.8s;
+}
+
+.fa-brands:hover {
+    transform: translateY(-10px);
+}
+
+.pinks-bg {
+    background: linear-gradient(90deg, #FBEDEB 0%, #FBECEB 100%);
+}
+
+.footers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1520px;
+    height: 92px;
+    background: linear-gradient(90deg, #FBEDEB 0%, #FBECEB 100%);
+    margin-top: 100px;
+}
+
+.favorits {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  padding: 0 100px;
+}
+
+
+.favorits .ico-ns .fa-heart {
+    color: red !important;
+}

@@ -1,0 +1,400 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-read {
+    font-size: 30px;
+    font-family: 'Irish Grover', cursive;
+    padding: 45px;
+    font-weight: 400;
+}
+
+.ly-logo {
+    font-size: 30px;
+    font-weight: 400;
+    color: #2ecc71;
+}
+
+.header-ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    text-decoration: none;
+    list-style: none;
+    margin-top: -65px;
+}
+
+.header-ul li a {
+    position: relative;
+    text-decoration: none;
+    color: #000;
+    padding-bottom: 5px;
+}
+
+.header-ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #2ecc71;
+    transition: width 0.7s ease;
+}
+
+.header-ul li a:hover::after {
+    width: 100%;
+}
+
+.header-ul li a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.icons-plus-wel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: end;
+    justify-content: end;
+    gap: 40px;
+    margin-top: -25px;
+    margin-right: 40px;
+}
+
+.icons-head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.fa-solid {
+    transition: 0.7s;
+}
+
+.fa-heart {
+    transition: 0.7s;
+}
+
+.fa-solid:hover {
+    transform: translateY(-10px);
+}
+
+.fa-heart:hover {
+    transform: translateY(-10px);
+}
+
+.profiles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.buy-btn {
+    width: 267px;
+    height: 38px;
+    border: none;
+    background: #000000DE;
+    color: #fff;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.buy-btn:hover {
+    background-color: transparent;
+    color: #000;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    margin-right: 300px;
+    justify-content: center;
+    margin-top: 120px;
+    gap: 100px;
+}
+
+.heros {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: -150px;
+}
+
+.most-pride {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+.hero-back {
+    width: 1256px;
+    height: 529px;
+    background: #F0EBEB;
+    margin-top: -130px;
+    border-radius: 30px;
+    margin-left: 130px;
+}
+
+.head-description {
+    padding: 40px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.genres {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: -300px;
+    margin-right: 300px;
+}
+
+.price {
+    font-size: 20px;
+    margin-right: 70px;
+}
+
+.icons-share {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    font-size: 25px;
+    margin-top: -320px;
+    margin-right: 100px;
+}
+
+.page {
+    margin-right: 105px;
+}
+
+.year {
+    margin-right: 80px;
+}
+
+.message {
+    display: flex;
+    align-items: end;
+    margin-top: -300px;
+    justify-content: end;
+    margin-right: 20px;
+    transition: 0.7s;
+}
+
+.message:hover{
+    transform: translateY(-5px);
+}
+
+#heart {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+#heart.active {
+    color: red;
+}
+
+.coment-logo {
+    font-weight: 400;
+    font-size: 35px;
+    padding: 330px 140px;
+}
+
+.gray-bg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    width: 1270px;
+    height: 524px;
+    margin-top: -150px;
+    background: #EFEBE6;
+    margin-left: 130px;
+}
+
+.emily-bg {
+    width: 1123px;
+    height: 114px;
+    background: #FFFCF7;
+    border-radius: 20px;
+}
+
+.emily-p {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    margin-left: 150px;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -90px;
+}
+
+.star-eight {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    margin-top: 15px;
+}
+
+.star-eights {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    margin-top: -10px;
+}
+
+.stars-eight {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+
+.containers {
+    width: 796px;
+    height: 231.77978515625px;
+    background-image: url(./assets/image/book.png);
+    background-repeat: no-repeat;
+    margin-top: 200px;
+    z-index: 10;
+}
+
+.book-bg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    position: absolute;
+    background: conic-gradient(from 114.28deg at 57.64% 30.89%, #FAECC9 -183.6deg, rgba(249, 229, 199, 0.66) 21.63deg, #FAECC9 176.4deg, rgba(249, 229, 199, 0.66) 381.63deg);
+    width: 725px;
+    height: 231.77978515625px;
+    top: 2180px;
+    left: 795px;
+}
+
+.deliver {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px;
+    font-size: 28px;
+}
+
+
+.read-h-one {
+    padding: 30px 40px;
+    font-family: 'Irish Grover', cursive;
+    font-size: 26px;
+    font-size: 60px;
+}
+
+.borders {
+    width: 1520px;
+    height: 344px;
+    border: 2px solid #cccccc;
+    margin-top: 200px;
+}
+
+.phones-number {
+    padding: -10px -10px;
+    margin-left: 40px;
+    font-weight: 400;
+}
+
+.container-nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.lys {
+    font-size: 64px;
+    color: #00DC64;
+}
+
+.nav-ul-head {
+    margin-top: -110px;
+}
+
+.ul-heads {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.ul-heads>li>a {
+    text-decoration: none;
+    color: #000;
+}
+
+.li-visa {
+    max-width: 100px;
+}
+
+.image-visa {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    justify-content: center;
+    margin-left: 900px;
+}
+
+.bg-footer {
+    position: absolute;
+    box-shadow: -30px -10px 100px 100px #9AE1BC85;
+    left: 1470px;
+    margin-top: -120px;
+}
+
+.icons-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-top: 40px;
+}
+
+.pink-bgs {
+    position: absolute;
+    box-shadow: -20px 20px 100px 100px #F7DAD680;
+    left: 170px;
+}
+
+.fa-brands {
+    transition: 0.8s;
+}
+
+.fa-brands:hover {
+    transform: translateY(-10px);
+}
+
+.pinks-bg {
+    background: linear-gradient(90deg, #FBEDEB 0%, #FBECEB 100%);
+}
+
+.footers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1520px;
+    height: 92px;
+    background: linear-gradient(90deg, #FBEDEB 0%, #FBECEB 100%);
+    margin-top: 100px;
+}
